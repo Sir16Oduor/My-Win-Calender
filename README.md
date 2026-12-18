@@ -30,49 +30,6 @@ The application aims to help users move beyond simply scheduling activities by a
 | Vercel | Deployment and hosting |
 | ESLint & Prettier | Code quality and formatting |
 
-## Getting Started
-
-### Prerequisites
-
-- Node.js
-- npm
-
-### Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/Sir16Oduor/My-Win-Calender.git
-```
-
-Navigate into the project:
-
-```bash
-cd my-win-calendar
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start the development server:
-
-```bash
-npm run dev
-```
-
-### Available Scripts
-
-```bash
-npm run dev
-npm run build
-npm run lint
-npm run format
-npm run check
-```
-
 ## Project Status
 
 **Currently in development.**
@@ -82,8 +39,6 @@ The initial TanStack Start project setup has been created. Authentication, datab
 ## Deployment
 
 The project is intended to be deployed using Vercel.
-
-Firebase configuration will be managed through environment variables.
 
 ## Future Development
 
